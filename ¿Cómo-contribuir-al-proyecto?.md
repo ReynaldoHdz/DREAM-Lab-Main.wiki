@@ -61,7 +61,7 @@ test | Agregar o corregir tests
 ### ¿Cómo referenciar un error o característica?
 > [!IMPORTANT]
 > Para poder referenciar un error o característica, es necesario primero definir un _issue_. Se puede definir un _issue_ en la sección **Issues** > **New Issue** o da click [aquí](https://github.com/ReynaldoHdz/DREAM-Lab-Main/issues/new).
-1. Vista la sección de (Issues)[https://github.com/ReynaldoHdz/DREAM-Lab-Main/issues] para comprobar el índice del _issue_ que se resolvió.
+1. Vista la sección de [Issues](https://github.com/ReynaldoHdz/DREAM-Lab-Main/issues) para comprobar el índice del _issue_ que se resolvió.
 2. Escribir `#` seguido del índice del _issue_. Por ejemplo: `#235`
 
 ### Ejemplo
