@@ -1,20 +1,24 @@
-# Consideraciones generales:
+# Consideraciones generales
 
-Cada integrante del equipo cuenta con una branch personal.
-Existe una branch general ‘main’ donde se encuentra la versión definitiva del proyecto.
-Cualquier contribución debe ser efectuada en la branch personal del contribuyente para posteriormente ser integrada a la branch de desarrollo ‘dev’.
-Todos los integrantes pueden efectuar commits en cualquier momento, pero sólo el líder del área puede hacer merge. 
-Debe de haber aprobación de una mayor parte de los miembros del equipo de trabajo para realizar un merge a la branch general ‘main’.
-Cada commit debe de ir acompañado con un título y descripción breve sobre los cambios realizados. 
-En caso de existir la participación de múltiples integrantes dentro de un commit se incluyen todos los nombres en la sección de detalles.
+1. Cada integrante del equipo cuenta con una _branch_ personal.
+2. Existe una _branch_ general ‘main’ donde se encuentra la versión definitiva del proyecto.
+3. Cualquier contribución debe ser efectuada en la _branch_ personal del contribuyente para posteriormente ser integrada a la _branch_ de desarrollo ‘dev’.
+4. Todos los integrantes pueden efectuar _commits_ en cualquier momento, pero sólo el líder del área puede hacer _merge_. 
+5. Debe de haber aprobación de una mayor parte de los miembros del equipo de trabajo para realizar un _merge_ a la _branch_ general ‘main’.
+6. Cada _commit_ debe de ir acompañado con un título y descripción breve sobre los cambios realizados. 
+7. En caso de existir la participación de múltiples integrantes dentro de un _commit_ se incluyen todos los nombres en la sección de detalles.
 
 
 # Formatos para contribuciones
 
 ## Estructura de un Commit
-1. **Tipo**, describe en una palabra qué hiciste en el commit, por ejemplo fix al resolver un error.
-2. **Alcance [opcional]**, se pone entre paréntesis y se refiere a qué parte de la aplicación se ve afectada por el commit, por ejemplo (Button).
-3. **Mensaje**, descripción breve de lo implementado. 
+Los _commits_ deben seguir la siguiente estructura: `<TIPO> (<ALCANCE>) <MENSAJE>`
+1. **Tipo**: Describe en una palabra lo que se hizo en el _commit_, por ejemplo `fix` cuando se resolvió un error (Ver esta [tabla](https://github.com/ReynaldoHdz/DREAM-Lab-Main/wiki/%C2%BFC%C3%B3mo-contribuir-al-proyecto%3F#tipos-de-commits) como referencia).
+2. **Alcance [opcional]**: Se pone entre paréntesis y se refiere a qué parte de la aplicación se ve afectada por el _commit_, por ejemplo `(Button)`.
+3. **Mensaje**: Descripción breve de lo implementado. Es importante considerar lo siguiente de los mensajes:
+   - Ser claro y conciso.
+   - Utilizar verbos imperativos al inicio del mensaje. Por ejemplo: `Agregar`, `Actualizar`, etc.
+   - Utilizar menos de 50 caracteres.
 
 ## Tipos de Commits
 |**Tipo** | **Descripción**
