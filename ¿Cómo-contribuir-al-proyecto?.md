@@ -14,13 +14,15 @@
 ## Commits
 
 ### Estructura de un Commit
-Los _commits_ deben seguir la siguiente estructura: `<TIPO> (<ALCANCE>) <MENSAJE>`
+Los _commits_ deben seguir la siguiente estructura: `<TIPO>: (<ALCANCE>) <MENSAJE>`
 1. **Tipo**: Describe en una palabra lo que se hizo en el _commit_, por ejemplo `fix` cuando se resolvió un error (Ver esta [tabla](#tipos-de-commits) como referencia).
 2. **Alcance [opcional]**: Se pone entre paréntesis y se refiere a qué parte de la aplicación se ve afectada por el _commit_, por ejemplo `(Button)`.
 3. **Mensaje**: Descripción breve de lo implementado. Es importante considerar lo siguiente de los mensajes:
-   - Ser claro y conciso.
-   - Utilizar verbos imperativos al inicio del mensaje. Por ejemplo: `Agregar`, `Actualizar`, etc.
-   - Utilizar menos de 50 caracteres.
+> [!TIP]
+> Para escribir un mejor mensaje, es recomendable tomar las siguientes consideraciones:
+> - Ser claro y conciso.
+> - Utilizar verbos imperativos al inicio del mensaje. Por ejemplo: `Agregar`, `Actualizar`, etc.
+> - Utilizar menos de 50 caracteres.
 
 ### Tipos de Commits
 |**Tipo** | **Descripción**
@@ -34,6 +36,10 @@ perf | Mejoras en el rendimiento
 revert | Reversiones a un _commit_ anterior
 style | Cambios en la sintaxis
 test | Agregar o corregir tests
+
+### Ejemplos
+- Feat: (Reservaciones) Agregar botón para cancelar reservación
+- Style: (Login) Alinear colores con paleta de la empresa
 
 ## Pull Requests
 
