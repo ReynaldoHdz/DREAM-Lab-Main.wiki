@@ -11,7 +11,9 @@
 
 # Formatos para contribuciones
 
-## Estructura de un Commit
+## Commits
+
+### Estructura de un Commit
 Los _commits_ deben seguir la siguiente estructura: `<TIPO> (<ALCANCE>) <MENSAJE>`
 1. **Tipo**: Describe en una palabra lo que se hizo en el _commit_, por ejemplo `fix` cuando se resolvió un error (Ver esta [tabla](https://github.com/ReynaldoHdz/DREAM-Lab-Main/wiki/%C2%BFC%C3%B3mo-contribuir-al-proyecto%3F#tipos-de-commits) como referencia).
 2. **Alcance [opcional]**: Se pone entre paréntesis y se refiere a qué parte de la aplicación se ve afectada por el _commit_, por ejemplo `(Button)`.
@@ -20,7 +22,7 @@ Los _commits_ deben seguir la siguiente estructura: `<TIPO> (<ALCANCE>) <MENSAJE
    - Utilizar verbos imperativos al inicio del mensaje. Por ejemplo: `Agregar`, `Actualizar`, etc.
    - Utilizar menos de 50 caracteres.
 
-## Tipos de Commits
+### Tipos de Commits
 |**Tipo** | **Descripción**
 -- | --
 feat | Nuevas características
@@ -29,29 +31,26 @@ build | Cambios en el sistema de compilación
 chore | Cambios que no afectan el entorno de producción
 docs | Cambios en la documentación
 perf | Mejoras en el rendimiento
-revert | Reversiones a un commit anterior
+revert | Reversiones a un _commit_ anterior
 style | Cambios en la sintaxis
 test | Agregar o corregir tests
 
-## Estructura de un Pull Request
-1. Descripción de cambios.
+## Pull Requests
 
-    a. Cambio A
+### Estructura de un Pull Request
+```
+## Descripción de cambios
+<!--- Descripción en formato de viñetas -->
 
-    b. Cambio B
+## Error que resuelve o característica que se implementa
+<!--- Número y enlace -->
 
-    c. …
-2. Error que resuelve o característica que se implementa
-3. Número y enlace
-4. Lista de Verificación
-
-     [ ] Revisé a detalle mi código.
-
-     [ ] Si se trata de una característica esencial, he realizado las pruebas correspondientes.
-
-     [ ] Agregué comentarios a mi código.
-
-     [ ] Mis cambios no generan ninguna alerta.
+## Lista de Verificación
+- [ ] Revisé a detalle mi código.
+- [ ] Si se trata de una característica esencial, he realizado las pruebas correspondientes.
+- [ ] Agregué comentarios a mi código.
+- [ ] Mis cambios no generan ninguna alerta.
+```
 
 ## Ejemplos
 
