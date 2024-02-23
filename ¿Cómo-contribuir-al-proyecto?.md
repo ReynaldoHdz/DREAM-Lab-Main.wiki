@@ -15,7 +15,7 @@
 
 ### Estructura de un Commit
 Los _commits_ deben seguir la siguiente estructura: `<TIPO> (<ALCANCE>) <MENSAJE>`
-1. **Tipo**: Describe en una palabra lo que se hizo en el _commit_, por ejemplo `fix` cuando se resolvió un error (Ver esta [tabla](https://github.com/ReynaldoHdz/DREAM-Lab-Main/wiki/%C2%BFC%C3%B3mo-contribuir-al-proyecto%3F#tipos-de-commits) como referencia).
+1. **Tipo**: Describe en una palabra lo que se hizo en el _commit_, por ejemplo `fix` cuando se resolvió un error (Ver esta [tabla](#tipos-de-commits) como referencia).
 2. **Alcance [opcional]**: Se pone entre paréntesis y se refiere a qué parte de la aplicación se ve afectada por el _commit_, por ejemplo `(Button)`.
 3. **Mensaje**: Descripción breve de lo implementado. Es importante considerar lo siguiente de los mensajes:
    - Ser claro y conciso.
@@ -52,31 +52,26 @@ test | Agregar o corregir tests
 - [ ] Mis cambios no generan ninguna alerta.
 ```
 
-## Ejemplos
+### ¿Cómo referenciar un error o característica?
+> [!IMPORTANT]
+> Para poder referenciar un error o característica, es necesario primero definir un _issue_. Se puede definir un _issue_ en la sección **Issues** > **New Issue** o da click [aquí](https://github.com/ReynaldoHdz/DREAM-Lab-Main/issues/new).
+1. Vista la sección de (Issues)[https://github.com/ReynaldoHdz/DREAM-Lab-Main/issues] para comprobar el índice del _issue_ que se resolvió.
+2. Escribir `#` seguido del índice del _issue_. Por ejemplo: `#235`
 
+### Ejemplo
+> [!NOTE]
+> El enlace a los issues no se puede visualizar en las páginas de la wiki.
 
-### Pull request 
-**Descripción de cambios**
-* Botón de agregar usuario 
-* Funcionalidad de eliminar cuenta
+#### Descripción de cambios
+- Agregar botón para cancelar reservación
+- Agregar endpoint al API para cancelar reservación
 
-**Error que se resuelve o característica que se implementa**
-* Implementa la funcionalidad de agregar usuarios a la reservación
-* Implementa la funcionalidad de eliminar cuenta de usuario
+#### Error que resuelve o característica que se implementa
+[Issue #43504](https://www.example.com/)
 
-**Número y enlace**
-* [Issue #43504](https://www.example.com/)
-
-**Lista de verificación**
-* [X] Revisé a detalle mi código.
-* [X] Si se trata de una característica esencial, he realizado las pruebas correspondientes.
-* [X] Agregué comentarios a mi código.
-* [X] Mis cambios no generan ninguna alerta.
-
-
-### Commit
-* Fix: Get request
-* Login de usuario en /login
-* Se arregla el bug que no permitía el get request para la contraseña de usuario
-* Fixed bug that broke get request for user password
+#### Lista de Verificación
+- [X] Revisé a detalle mi código.
+- [X] Si se trata de una característica esencial, he realizado las pruebas correspondientes.
+- [X] Agregué comentarios a mi código.
+- [X] Mis cambios no generan ninguna alerta.
 
