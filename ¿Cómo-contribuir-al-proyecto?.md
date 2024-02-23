@@ -73,7 +73,7 @@ test | Agregar o corregir tests
 - Agregar endpoint al API para cancelar reservación
 
 #### Error que resuelve o característica que se implementa
-[Issue #43504](https://www.example.com/)
+- [Issue #43504](https://www.example.com/)
 
 #### Lista de Verificación
 - [X] Revisé a detalle mi código.
