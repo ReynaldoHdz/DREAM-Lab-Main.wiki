@@ -71,17 +71,13 @@ Además, el back-end se conecta con un componente de inteligencia artificial par
 Detallar la descomposición del sistema en subsistemas y componentes, incluyendo una descripción de la funcionalidad de cada uno.
 
 ### 3.3 Diseño de la Interfaz
-
-Vista de computadora
-* Alumno: https://n9.cl/l8bd4 
-* Profesor: https://n9.cl/b09nl 
-* Administrador: https://n9.cl/7boin 
-
-Vista móvil
-* https://n9.cl/54fvk 
-
-Vista del video wall
-* https://shorturl.at/esDZ1 
+| Vista            | Enlace                            |
+|------------------|-----------------------------------|
+| Alumno (PC)      | [https://n9.cl/l8bd4](https://n9.cl/l8bd4)  |
+| Profesor (PC)    | [https://n9.cl/b09nl](https://n9.cl/b09nl)  |
+| Administrador (PC) | [https://n9.cl/7boin](https://n9.cl/7boin)  |
+| Vista móvil      | [https://n9.cl/54fvk](https://n9.cl/54fvk)  |
+| Vista del video wall | [https://shorturl.at/esDZ1](https://shorturl.at/esDZ1) |
 
 ### 3.4 Diseño de Datos
 
