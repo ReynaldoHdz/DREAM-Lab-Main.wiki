@@ -6,7 +6,11 @@ El propósito de este documento es proporcionar una explicación detallada de lo
 
 ### 1.2 Alcance
 
-Detallar el alcance del sistema o subsistema que el documento cubre.
+El documento proporciona una descripción exhaustiva de la aplicación "D.R.E.A.M. Lab", abarcando sus funcionalidades de reservación, sistema de voz, administración y video wall, diseñadas tanto para computadoras como para dispositivos móviles. En su versión actual, el escrito presenta la arquitectura básica del proyecto mediante un diagrama claro y conciso, mismo que viene acompañado de la descripción de los componentes y su funcionamiento; esto para proporcionar una comprensión integral del sistema.
+
+Además, se incluyen las pantallas preliminares del mockup, las cuales han sido desarrolladas utilizando la herramienta Figma. Estas pantallas ofrecen una visualización anticipada de la interfaz de usuario y facilitan la comprensión de la experiencia que tendrán las personas al interactuar con la aplicación.
+
+Por último, el documento aborda los atributos de calidad del sistema, que son usabilidad, seguridad y mantenibilidad. Cada uno de estos aspectos es detalladamente explicado, resaltando los criterios que serán considerados durante la fase de desarrollo del proyecto. Este enfoque garantiza que la aplicación no solo cumpla con las expectativas funcionales, sino que también sea fácil de usar, segura y mantenible a largo plazo.
 
 ### 1.3 Definiciones, Acrónimos y Abreviaturas
 
