@@ -66,7 +66,15 @@ Descripción de componentes:
 
 ### 3.3 Diseño de la Interfaz
 
-Describir las interfaces entre los componentes del sistema, incluyendo tipos de datos, mecanismos de comunicación y protocolos.
+![image](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/36185d6d-8001-4b23-aeb2-39c3d0588798)
+
+![image](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/d183b7ec-eb82-41fc-ad66-5d6bb59193f5)
+
+![image](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/088e4567-929e-4ebb-b519-ca3584f83644)
+
+![image](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/4b3a4772-9e21-4e9c-8620-41f995f907e9)
+
+![image](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/c3c6a469-074f-4243-bb92-8c7e985be32f)
 
 ### 3.4 Diseño de Datos
 
