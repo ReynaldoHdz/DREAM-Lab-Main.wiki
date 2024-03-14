@@ -96,9 +96,13 @@ Detallar el diseño de la estructura de datos, incluyendo modelos de datos, diag
 Descripción de componentes:
 
 * **Front-end:** Interfaz gráfica con la que los usuarios interactúan y realizan peticiones a la aplicación. Esta involucra aspectos visuales como son colores, animaciones, y fondos. Este está desarrollado principalmente con React debido a su estructura modular que facilita la creación y mantenimiento de componentes reutilizables. 
+
 * **Back-end:** Aspectos lógicos que permiten que la aplicación funcione. Involucra el manejo de solicitudes, el procesamiento de información, así como la interacción con la base de datos y otros componentes. Este está basado en Node.js debido a su capacidad de manejar múltiples conexiones simultáneas de manera eficiente. 
+
 * **Inteligencia artificial (IA):** Componente encargado de manejar el sistema de prioridad y asignación de espacios, así como la realización de recomendaciones para cada usuario, esto tanto dentro del menú de experiencias como en el módulo de asistencia con voz. El apartado de voz trabaja con el servicio de OpenAI para mejorar la interacción con el usuario y brindar una experiencia más inmersiva. 
+
 * **Base de datos (BD):** Espacio virtual donde se almacena, maneja y accede a información de forma estructurada. Aquí se encuentran las credenciales de acceso, información de las experiencias y espacios, así como datos sobre las reservaciones y sus estados. La base de datos es de carácter relacional y está fabricada con Azure SQL.
+
 * **Testing:** Componente para la ejecución de pruebas. Este tiene un sistema de interacción con las pantallas del front-end para examinar su correcto funcionamiento. 
 
 ### 4.2 Detalles de la Interfaz del Usuario
@@ -123,8 +127,9 @@ Describir el diseño de la interfaz de usuario, incluyendo mockups, flujos de us
 
 La seguridad de la aplicación se abordará con las siguientes medidas específicas:
 
-* Control de acceso basado en roles: Se establecerán roles de usuario con permisos específicos para acceder a diferentes funcionalidades de la aplicación, garantizando así que solo los usuarios autorizados puedan realizar ciertas acciones.
-* Encriptación de datos: Todos los datos sensibles, como contraseñas y datos de tarjetas de crédito, se almacenarán en la base de datos utilizando algoritmos de encriptación robustos para protegerlos contra accesos no autorizados.
+* **Control de acceso basado en roles:** Se establecerán roles de usuario con permisos específicos para acceder a diferentes funcionalidades de la aplicación, garantizando así que solo los usuarios autorizados puedan realizar ciertas acciones.
+
+* **Encriptación de datos:** Todos los datos sensibles, como contraseñas y datos de tarjetas de crédito, se almacenarán en la base de datos utilizando algoritmos de encriptación robustos para protegerlos contra accesos no autorizados.
 
 ### 5.3 Mantenibilidad
 
@@ -140,9 +145,9 @@ Para facilitar la mantenibilidad del sistema, se seguirán las siguientes práct
 
 Además de los atributos de calidad mencionados anteriormente, se abordarán otras consideraciones relevantes para el éxito general del proyecto:
 
-* Fiabilidad y Disponibilidad Continua: Se implementará un sistema de monitoreo proactivo para detectar cualquier anomalía en el funcionamiento del sistema y tomar medidas correctivas de manera inmediata. Además, se establecerán procedimientos de respaldo y recuperación de datos para garantizar la continuidad del servicio en caso de fallas inesperadas.
+* **Fiabilidad y Disponibilidad Continua:** Se implementará un sistema de monitoreo proactivo para detectar cualquier anomalía en el funcionamiento del sistema y tomar medidas correctivas de manera inmediata. Además, se establecerán procedimientos de respaldo y recuperación de datos para garantizar la continuidad del servicio en caso de fallas inesperadas.
 
-* Escalabilidad y Flexibilidad: El diseño del sistema se enfocará en permitir su escalabilidad y adaptabilidad a medida que crezca el número de usuarios y la complejidad de las operaciones. Se utilizarán arquitecturas y tecnologías que permitan una fácil escalabilidad horizontal y vertical, así como la incorporación de nuevas funcionalidades y componentes sin interrupciones en el servicio.
+* **Escalabilidad y Flexibilidad:** El diseño del sistema se enfocará en permitir su escalabilidad y adaptabilidad a medida que crezca el número de usuarios y la complejidad de las operaciones. Se utilizarán arquitecturas y tecnologías que permitan una fácil escalabilidad horizontal y vertical, así como la incorporación de nuevas funcionalidades y componentes sin interrupciones en el servicio.
 
 ## 6. Otros
 
