@@ -1,10 +1,8 @@
 ## 1. Introducción
 
-El propósito de este documento es proporcionar una explicación detallada de los diversos componentes que conforman la aplicación web del "D.R.E.A.M. Lab". Esto incluye una cobertura completa de sus funcionalidades, arquitectura, atributos de calidad, escalabilidad, entre otros aspectos importantes. Está dirigido a stakeholders y miembros del equipo de desarrollo de la consultoría CodeCraft Solutions. Por lo tanto, se incluye un lenguaje técnico acompañado de un diccionario aclaratorio para abreviaturas y tecnicismos.
-
 ### 1.1 Propósito
 
-Describir el propósito de este documento de diseño del sistema, su alcance y a quién está destinado.
+El propósito de este documento es proporcionar una explicación detallada de los diversos componentes que conforman la aplicación web del "D.R.E.A.M. Lab". Esto incluye una cobertura completa de sus funcionalidades, arquitectura, atributos de calidad, escalabilidad, entre otros aspectos importantes. Está dirigido a stakeholders y miembros del equipo de desarrollo de la consultoría CodeCraft Solutions. Por lo tanto, se incluye un lenguaje técnico acompañado de un diccionario aclaratorio para abreviaturas y tecnicismos.
 
 ### 1.2 Alcance
 
