@@ -42,11 +42,25 @@ Enumerar cualquier suposición hecha durante el diseño del sistema y cualquier 
 
 ### 3.1 Representación Arquitectónica
 
-Describir el modelo arquitectónico elegido para el sistema, incluyendo estilos, patrones y estrategias de diseño utilizados.
+A continuación, se muestra un diagrama que ilustra la interconexión de los distintos componentes de la aplicación web.
+
+Diagrama de componentes
+
+Diagrama aqui
+
+Descripción del diagrama: El usuario accede a la aplicación del D.R.E.A.M. Lab desde su computadora o dispositivo móvil. Una vez dentro, puede interactuar con diversas pantallas del front-end, como la de inicio de sesión, el menú de experiencias y el sistema de reservas. Cada una de estas pantallas se comunica con el backend para procesar las solicitudes del usuario. Estas solicitudes son atendidas mediante consultas a la base de datos, permitiendo al usuario visualizar información como descripciones de los espacios disponibles y horarios. 
+
+Además, el back-end se conecta con un componente de inteligencia artificial para abordar solicitudes especiales, como la priorización de usuarios en sus procesos de reserva, y la generación de recomendaciones personalizadas.
+
 
 ### 3.2 Descomposición del Sistema
 
-Detallar la descomposición del sistema en subsistemas y componentes, incluyendo una descripción de la funcionalidad de cada uno.
+Descripción de componentes:
+
+*** Front-end:** Interfaz gráfica con la que los usuarios interactúan y realizan peticiones a la aplicación. Esta involucra aspectos visuales como son colores, animaciones, y fondos. Este está desarrollado principalmente con React debido a su estructura modular que facilita la creación y mantenimiento de componentes reutilizables. 
+*** Back-end: **Aspectos lógicos que permiten que la aplicación funcione. Involucra el manejo de solicitudes, el procesamiento de información, así como la interacción con la base de datos y otros componentes. Este está basado en Node.js debido a su capacidad de manejar múltiples conexiones simultáneas de manera eficiente. 
+*** Inteligencia artificial (IA):** Componente encargado de manejar el sistema de prioridad y asignación de espacios, así como la realización de recomendaciones para cada usuario, esto tanto dentro del menú de experiencias como en el módulo de asistencia con voz. El apartado de voz trabaja con el servicio de OpenAI para mejorar la interacción con el usuario y brindar una experiencia más inmersiva. 
+*** Base de datos (BD): ** Espacio virtual donde se almacena, maneja y accede a información de forma estructurada. Aquí se encuentran las credenciales de acceso, información de las experiencias y espacios, así como datos sobre las reservaciones y sus estados. La base de datos es de carácter relacional y está fabricada con Azure SQL.
 
 ### 3.3 Diseño de la Interfaz
 
@@ -55,6 +69,8 @@ Describir las interfaces entre los componentes del sistema, incluyendo tipos de 
 ### 3.4 Diseño de Datos
 
 Detallar el diseño de la estructura de datos, incluyendo modelos de datos, diagramas de entidad-relación y cualquier consideración de persistencia de datos.
+
+![BD_Reto-Diagrama Relacional](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/643049bc-8fd2-40c8-aaea-ec260a925389)
 
 ## 4. Detalles del Diseño
 
