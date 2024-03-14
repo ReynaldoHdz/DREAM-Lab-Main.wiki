@@ -107,8 +107,6 @@ A continuación se presenta un diagrama con las interacciones y flujos de la apl
 
 ![Diagrama sin título (6)](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/114451467/f45d8f94-0d03-40ed-9ece-9998692806bc)
 
-Describir el diseño de la interfaz de usuario, incluyendo mockups, flujos de usuario y elementos de interacción.
-
 ## 5. Atributos de Calidad del Sistema
 
 ### 5.1 Usabilidad
