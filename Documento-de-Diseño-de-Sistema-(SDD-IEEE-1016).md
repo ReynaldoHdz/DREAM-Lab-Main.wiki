@@ -55,19 +55,20 @@ Además, el back-end se conecta con un componente de inteligencia artificial par
 
 ### 3.2 Descomposición del Sistema
 
-
+Detallar la descomposición del sistema en subsistemas y componentes, incluyendo una descripción de la funcionalidad de cada uno.
 
 ### 3.3 Diseño de la Interfaz
 
-![image](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/36185d6d-8001-4b23-aeb2-39c3d0588798)
+Vista de computadora
+* Alumno: https://n9.cl/l8bd4 
+* Profesor: https://n9.cl/b09nl 
+* Administrador: https://n9.cl/7boin 
 
-![image](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/d183b7ec-eb82-41fc-ad66-5d6bb59193f5)
+Vista móvil
+* https://n9.cl/54fvk 
 
-![image](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/088e4567-929e-4ebb-b519-ca3584f83644)
-
-![image](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/4b3a4772-9e21-4e9c-8620-41f995f907e9)
-
-![image](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/c3c6a469-074f-4243-bb92-8c7e985be32f)
+Vista del video wall
+* https://shorturl.at/esDZ1 
 
 ### 3.4 Diseño de Datos
 
@@ -93,23 +94,40 @@ Describir el diseño de la interfaz de usuario, incluyendo mockups, flujos de us
 
 ## 5. Atributos de Calidad del Sistema
 
-### 5.1 Rendimiento
+### 5.1 Usabilidad
 
-Describir los requisitos y estrategias de rendimiento, incluyendo tiempos de respuesta y capacidad de procesamiento.
+* Investigación de usuarios: Se llevará a cabo una investigación exhaustiva de los usuarios potenciales de la aplicación para comprender sus necesidades, preferencias y comportamientos. Esto incluirá la realización de entrevistas, encuestas y pruebas de usabilidad para obtener información valiosa sobre cómo mejorar la experiencia del usuario.
+
+* Diseño centrado en el usuario: Se seguirán los principios del diseño centrado en el usuario para garantizar que la aplicación satisfaga las necesidades y expectativas de los usuarios finales. Se desarrollarán prototipos y wireframes iterativos que se someterán a pruebas de usabilidad con usuarios reales para validar y refinar el diseño.
+
+* Intuitividad y simplicidad: Se priorizará la simplicidad y la claridad en el diseño de la interfaz de usuario, asegurándose de que las funciones principales sean fácilmente accesibles y comprensibles para los usuarios sin la necesidad de instrucciones adicionales. Se evitarán la sobrecarga de información y las interfaces complicadas que puedan abrumar a los usuarios.
+
+* Feedback y mejora continua: Se establecerá un sistema para recopilar y analizar el feedback de los usuarios sobre la aplicación, incluyendo comentarios, sugerencias y quejas. Este feedback se utilizará para identificar áreas de mejora y realizar ajustes en el diseño y la funcionalidad de la aplicación de manera continua.
+
+* Accesibilidad: Se asegurará de que la aplicación sea accesible para todos los usuarios, incluyendo aquellos con discapacidades físicas o cognitivas. Se seguirán las pautas de accesibilidad web y se realizarán pruebas de accesibilidad para garantizar que la aplicación cumpla con los estándares de accesibilidad establecidos.
 
 ### 5.2 Seguridad
 
-Detallar las consideraciones y estrategias de seguridad, incluyendo autenticación, autorización y cifrado.
+La seguridad de la aplicación se abordará con las siguientes medidas específicas:
+
+* Control de acceso basado en roles: Se establecerán roles de usuario con permisos específicos para acceder a diferentes funcionalidades de la aplicación, garantizando así que solo los usuarios autorizados puedan realizar ciertas acciones.
+* Encriptación de datos: Todos los datos sensibles, como contraseñas y datos de tarjetas de crédito, se almacenarán en la base de datos utilizando algoritmos de encriptación robustos para protegerlos contra accesos no autorizados.
 
 ### 5.3 Mantenibilidad
 
-Explicar cómo se ha diseñado el sistema para facilitar la mantenibilidad y la extensibilidad.
+Para facilitar la mantenibilidad del sistema, se seguirán las siguientes prácticas:
+
+* Principios de diseño limpio: Se escribirá código limpio y bien estructurado siguiendo los principios de SOLID y DRY, lo que facilitará la comprensión y modificación del código en el futuro.
+* Documentación exhaustiva: Se documentarán todas las decisiones de diseño, así como el funcionamiento interno de los componentes del sistema, para facilitar la comprensión y el mantenimiento por parte de futuros desarrolladores.
+* Pruebas automatizadas: Se implementarán pruebas unitarias y de integración exhaustivas para detectar y corregir errores de manera eficiente, garantizando así la estabilidad y fiabilidad del sistema a lo largo del tiempo.
 
 ### 5.4 Otras Consideraciones
 
-Discutir otros atributos de calidad relevantes, como la fiabilidad, la escalabilidad y la usabilidad.
+Además de los atributos de calidad mencionados anteriormente, se abordarán otras consideraciones relevantes para el éxito general del proyecto:
 
-https://iso25000.com/index.php/normas-iso-25000/iso-25010 
+* Fiabilidad y Disponibilidad Continua: Se implementará un sistema de monitoreo proactivo para detectar cualquier anomalía en el funcionamiento del sistema y tomar medidas correctivas de manera inmediata. Además, se establecerán procedimientos de respaldo y recuperación de datos para garantizar la continuidad del servicio en caso de fallas inesperadas.
+* Escalabilidad y Flexibilidad: El diseño del sistema se enfocará en permitir su escalabilidad y adaptabilidad a medida que crezca el número de usuarios y la complejidad de las operaciones. Se utilizarán arquitecturas y tecnologías que permitan una fácil escalabilidad horizontal y vertical, así como la incorporación de nuevas funcionalidades y componentes sin interrupciones en el servicio.
+
 
 ## 6. Otros
 
