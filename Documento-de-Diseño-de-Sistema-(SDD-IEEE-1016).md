@@ -46,7 +46,7 @@ A continuación, se muestra un diagrama que ilustra la interconexión de los dis
 
 Diagrama de componentes
 
-Diagrama aqui
+![Default View FINAL](https://github.com/ReynaldoHdz/DREAM-Lab-Main/assets/89491839/2bbad895-7a76-4f61-8f13-bd7fe0ddd626)
 
 Descripción del diagrama: El usuario accede a la aplicación del D.R.E.A.M. Lab desde su computadora o dispositivo móvil. Una vez dentro, puede interactuar con diversas pantallas del front-end, como la de inicio de sesión, el menú de experiencias y el sistema de reservas. Cada una de estas pantallas se comunica con el backend para procesar las solicitudes del usuario. Estas solicitudes son atendidas mediante consultas a la base de datos, permitiendo al usuario visualizar información como descripciones de los espacios disponibles y horarios. 
 
@@ -99,8 +99,6 @@ Explicar cómo se ha diseñado el sistema para facilitar la mantenibilidad y la 
 ### 5.4 Otras Consideraciones
 
 Discutir otros atributos de calidad relevantes, como la fiabilidad, la escalabilidad y la usabilidad.
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/802262ce-8554-433f-9419-9c8f8df79d7c/e011e7d3-07fa-4e98-be7d-6d43215b2474/Untitled.png)
 
 https://iso25000.com/index.php/normas-iso-25000/iso-25010 
 
