@@ -14,7 +14,16 @@ Por último, el documento aborda los atributos de calidad del sistema, que son u
 
 ### 1.3 Definiciones, Acrónimos y Abreviaturas
 
-Proporcionar definiciones para todos los términos, acrónimos y abreviaturas utilizados en el documento para asegurar que todos los lectores interpreten la información de manera uniforme.
+* **Sprint:** Periodo de tiempo definido, típicamente de 1 a 4 semanas, durante el cual se realizan un conjunto de tareas preestablecidas.
+* **Backlog:** Listado de las tareas y funcionalidades a desarrollar durante el proyecto.
+* **Base de datos (BD):** Espacio virtual donde se almacena, maneja y accede a información organizada de forma estructurada. 
+* **Caso de prueba:** Descripción detallada de cómo comprobar el correcto funcionamiento de un proceso o característica en un desarrollo de software. * Involucra pasos, entradas, y resultados esperados. 
+* **Application Programming Interface (API):** Conjunto de protocolos y reglas que permiten que diferentes aplicaciones se comuniquen entre sí. 
+* **Microservicios:** Tipo de arquitectura de software que involucra el desarrollo de una aplicación como un grupo de servicios independientes que se comunican entre sí mediante APIs.
+* **Cascading Style Sheets (CSS):** Lenguaje de programación enfocado a la creación de recursos visuales en páginas web (colores, diseños, fuentes).
+* **Hypertext Markup Language (HTML):** Lenguaje utilizado para la creación de páginas web. Permite definir la estructura básica de un sitio mediante objetos y etiquetas.
+* **JavaScript:** Lenguaje de programación de alto nivel utilizado para agregar funcionalidad e interactividad a los sitios web.
+
 
 ### 1.4 Referencias
 
